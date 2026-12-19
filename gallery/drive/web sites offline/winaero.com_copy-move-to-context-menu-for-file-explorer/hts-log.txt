@@ -1,0 +1,13 @@
+HTTrack3.52-0 launched on Sat, 19 Dec 2026 02:52:50 at https://winaero.com/download-copy-to-move-to-context-menu-commands-for-file-explorer/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://winaero.com/download-copy-to-move-to-context-menu-commands-for-file-explorer/#httrack-bundle=winaero.com -O1 C:\httrack_x64-noinst-3.52.0\Websites\https___winaero.com_download-copy-to-move-to-context-menu-commands-for-file-explorer_ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+02:52:51	Info: 	Note: due to https://winaero.com remote robots.txt rules, links beginning with these path will be forbidden: /news.php?item.*, /news.php?extend.*, /go.php*, /idx.php*, /special.php*, /e107_files/downloads/* (see in the options to disable this)
+
+HTTrack Website Copier/3.52-0 mirror complete in 9 seconds : 21 links scanned, 20 files written (973210 bytes overall) [469323 bytes received at 52147 bytes/sec], 776513 bytes transferred using HTTP compression in 15 files, ratio 33%, 6.5 requests per connection
+(No errors, 0 warnings, 1 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
